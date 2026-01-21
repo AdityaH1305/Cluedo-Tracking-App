@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Cluedo App",
+    "slug": "cluedo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1c1c1c"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1c1c1c"
+      },
+      "package": "com.adityah1305.cluedoapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "869d8cbe-cf9c-4682-944e-4e3ce8ee086d"
+      }
+    }
+  }
+}
